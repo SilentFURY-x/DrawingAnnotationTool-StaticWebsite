@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Interactive Drawing & Annotation Tool</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="app-container">
+    <h2>Interactive Drawing & Annotation</h2>
+
+    <div class="toolbar">
+        <div class="control-group">
+            <label>Shape Mode:</label>
+            <select id="shapeSelect" size="4">
+                <option value="freehand" selected>Freehand</option>
+                <option value="rectangle">Rectangle</option>
+                <option value="circle">Circle</option>
+                <option value="line">Line</option>
+            </select>
+        </div>
+
+        <div class="control-group">
+            <label>Color:</label>
+            <input type="color" id="colorPicker" value="#007bff">
+            
+            <label>Brush Size:</label>
+            <select id="brushSize">
+                <option value="2">Thin</option>
+                <option value="5" selected>Medium</option>
+                <option value="10">Thick</option>
+            </select>
+        </div>
+
+        <div class="control-group">
+            <label>Annotations:</label>
+            <textarea id="notes" placeholder="Add comments here..."></textarea>
+            <button id="clearBtn">Clear Canvas</button>
+        </div>
+    </div>
+
+    <div class="canvas-stack">
+        <canvas id="baseLayer" width="800" height="500"></canvas>
+        <canvas id="previewLayer" width="800" height="500"></canvas>
+    </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
